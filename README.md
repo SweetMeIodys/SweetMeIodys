@@ -6,6 +6,6 @@
 <details>
 <summary>ε•my nominations !!•₊°</summary>
 <br>
-<a href="https://github.com/title-town">title-town</a> • <a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a>• <a href="• <a href="https://github.com/PT-LIMINAL-TITLES">PT-LIMINAL-TITLES</a>
+<a href="https://github.com/title-town">title-town</a> • <a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a> • <a href="https://github.com/PT-LIMINAL-TITLES">PT-LIMINAL-TITLES</a>
 </details>
 </div>
